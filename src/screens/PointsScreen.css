@@ -1,0 +1,89 @@
+.points-screen {
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.points-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+.points-summary {
+  display: flex;
+  flex-direction: column;
+}
+
+.points-summary h2 {
+  margin: 0 0 8px 0;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.current-points {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.points-value {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1877f2;
+}
+
+.points-label {
+  font-size: 14px;
+  color: #65676a;
+}
+
+.streak-info {
+  text-align: right;
+}
+
+.streak-value {
+  font-size: 28px;
+  font-weight: 700;
+  color: #ff6b6b;
+}
+
+.streak-label {
+  font-size: 14px;
+  color: #65676a;
+}
+
+.points-chart-section, .rewards-section {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+.points-chart-section h3, .rewards-section h3 {
+  margin: 0 0 16px 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.rewards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 16px;
+}
+
+/* Responsive adjustments */
+@media (min-width: 768px) {
+  .points-header {
+    flex-direction: row;
+  }
+  
+  .rewards-container {
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  }
+}

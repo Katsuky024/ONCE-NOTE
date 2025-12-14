@@ -1,0 +1,93 @@
+.group-card {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.group-cover {
+  height: 120px;
+  overflow: hidden;
+}
+
+.group-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.group-info {
+  padding: 16px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.group-info h3 {
+  margin: 0 0 8px 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.group-description {
+  margin: 0 0 12px 0;
+  font-size: 14px;
+  color: #65676a;
+  line-height: 1.4;
+  flex: 1;
+}
+
+.group-stats {
+  margin-bottom: 12px;
+}
+
+.group-stats span {
+  font-size: 13px;
+  color: #65676a;
+  background-color: #e7f3ff;
+  padding: 4px 8px;
+  border-radius: 12px;
+}
+
+.group-actions {
+  display: flex;
+  gap: 8px;
+  padding: 0 16px 16px 16px;
+}
+
+.join-btn, .chat-btn {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.join-btn {
+  background-color: #1877f2;
+  color: white;
+}
+
+.join-btn.leave {
+  background-color: #e41e3f;
+}
+
+.join-btn:hover {
+  background-color: #166fe5;
+}
+
+.join-btn.leave:hover {
+  background-color: #c51733;
+}
+
+.chat-btn {
+  background-color: #e4e6eb;
+  color: #424445;
+}
+
+.chat-btn:hover {
+  background-color: #d8dadf;
+}

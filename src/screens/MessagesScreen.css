@@ -1,0 +1,21 @@
+.messages-screen {
+  max-width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Responsive adjustments */
+@media (min-width: 768px) {
+  .messages-screen {
+    max-width: 720px;
+    margin: 0 auto;
+  }
+}
+
+@media (min-width: 1024px) {
+  .messages-screen {
+    max-width: 1200px;
+    flex-direction: row;
+  }
+}
