@@ -1,0 +1,92 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e0e0e0;
+  z-index: 100;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  padding: 0;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 60px;
+  max-width: 100%;
+}
+
+.nav-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  height: 100%;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px 4px;
+  position: relative;
+  color: #65676a;
+  font-size: 12px;
+  transition: all 0.2s ease;
+}
+
+.nav-button.active {
+  color: #1877f2;
+  background-color: #f0f2f5;
+}
+
+.nav-button:hover:not(.active) {
+  background-color: #f0f2f5;
+}
+
+.nav-icon {
+  font-size: 20px;
+  margin-bottom: 2px;
+}
+
+.nav-label {
+  font-size: 11px;
+  margin-top: 2px;
+}
+
+.points-badge, .streak-badge {
+  position: absolute;
+  top: 5px;
+  right: 15px;
+  background-color: #ff6b6b;
+  color: white;
+  border-radius: 10px;
+  font-size: 10px;
+  font-weight: bold;
+  width: 16px;
+  height: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.points-badge {
+  background-color: #4CAF50;
+}
+
+/* Responsive adjustments */
+@media (min-width: 768px) {
+  .nav-container {
+    max-width: 768px;
+    margin: 0 auto;
+  }
+  
+  .nav-button {
+    padding: 8px 12px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .nav-container {
+    max-width: 1024px;
+  }
+}
